@@ -2,12 +2,11 @@
 
 ### Programming
 * [[Bootstrap form control|https://getbootstrap.jp/docs/5.0/forms/form-control/]]
-* [[]]
+* [[Form-notification Quick Start|https://developers.google.com/workspace/add-ons/editors/forms/quickstart/forms-notifications#respondentnotification.html]]
 * [[Emacs cheat sheet|http://www.rsch.tuis.ac.jp/~ohmi/literacy/emacs/quick.html]]
-* [[merge_printing (internal use only)|http://yapon.ibio.jp/~tendo/gsj/merge_printing/#]]
 
 #### Settings
-* vim (vi) setting should be written in `.virc`, not `.vimrc` on CentOS and its derivatives.
+* vim (vi) setting should be written in `.virc`, not `.vimrc` on CentOS and its descendants.
 * encoding should be written as:
 ```
 set encoding=utf-8
